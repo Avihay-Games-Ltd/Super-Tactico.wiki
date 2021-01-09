@@ -1,20 +1,20 @@
 **Super Tactico Wiki**
 
-* [Home](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki)
+* [Home](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki)
 
 
 **Dynamic Components & Code Design**
 
-* [GameObjects](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/GameObjects)
+* [GameObjects](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/GameObjects)
 
-* [Components](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Components)
+* [Components](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Components)
 
-* [Fields](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Fields)
+* [Fields](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Fields)
 
-* [Methods](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Methods)
+* [Methods](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Methods)
 
-* [Information Absorption](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Information-Absorption)
+* [Information Absorption](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Information-Absorption)
 
-* [Control](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Control)
+* [Control](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Control)
 
-* [Decisions & Stratgies](https://github.com/Avihay-Games-Ltd/SuperTactico/wiki/Decisions-&-Strategies)
+* [Decisions & Stratgies](https://github.com/Avihay-Games-Ltd/Super-Tactico/wiki/Decisions-&-Strategies)
